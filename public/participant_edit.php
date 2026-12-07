@@ -198,7 +198,7 @@ if ($proceed) {
                     <div id="orsee-public-edit-tabtrack" class="orsee-public-tabtrack">
                         <div id="orsee-public-edit-profile" class="orsee-public-tabpage">
                             <div class="orsee-public-profile-formwrap">
-                                <form id="orsee-public-unsubscribe-form" action="'.$edit_url.'" method="POST" class="orsee-public-profile-form">
+                                <form id="orsee-public-profile-form" action="'.$edit_url.'" method="POST" class="orsee-public-profile-form">
                                     '.csrf__field().'
                                     <div class="orsee-form-shell orsee-public-profile-shell">';
         participant__show_inner_form($form_input,$errors__dataform,'profile_form_public_edit');
@@ -246,7 +246,7 @@ if ($proceed) {
 
         echo '          <div id="orsee-public-edit-unsubscribe" class="orsee-public-tabpage">
                             <div class="orsee-public-profile-formwrap">
-                                <form action="'.$edit_url.'" method="POST" class="orsee-public-profile-form">
+                                <form id="orsee-public-unsubscribe-form" action="'.$edit_url.'" method="POST" class="orsee-public-profile-form">
                                     '.csrf__field().'
                                     <div class="orsee-form-shell orsee-public-profile-shell">
                                         <div class="field">
